@@ -22,7 +22,7 @@ kover = "0.9.11"
 ktlintGradle = "14.2.0"
 ktlint = "1.8.0"
 playPublisher = "4.1.2"
-compose-rules = "0.6.8"
+compose-rules = "0.6.10"
 
 android-compileSdk = "37"
 android-targetSdk = "37"
