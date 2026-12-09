@@ -2,6 +2,7 @@ package org.mariacf.tempusremedium.ui.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -17,8 +18,11 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Call
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
@@ -35,6 +39,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.SpanStyle
@@ -88,6 +93,7 @@ import org.mariacf.tempusremedium.ui.resources.course_open_ended
 import org.mariacf.tempusremedium.ui.resources.course_remaining
 import org.mariacf.tempusremedium.ui.resources.courses_title
 import org.mariacf.tempusremedium.ui.resources.days_count
+import org.mariacf.tempusremedium.ui.resources.emergency_button
 import org.mariacf.tempusremedium.ui.resources.empty_body
 import org.mariacf.tempusremedium.ui.resources.empty_title
 import org.mariacf.tempusremedium.ui.resources.greeting
@@ -139,6 +145,7 @@ fun TodayScreen(
     onLogCourseDose: (Medication, Int, DoseStatus) -> Unit = { _, _, _ -> },
     onUndoCourseDose: (Medication, Int) -> Unit = { _, _ -> },
     onAddCourse: () -> Unit = {},
+    onOpenEmergencyNumbers: () -> Unit = {},
 ) {
     var openSlot by rememberSaveable { mutableStateOf<TimeSlot?>(null) }
     var refillId by rememberSaveable { mutableStateOf<String?>(null) }
@@ -163,6 +170,8 @@ fun TodayScreen(
         Spacer(Modifier.height(28.dp))
         if (medications.isEmpty()) {
             EmptyState(onAddMedication, onAddCourse)
+            Spacer(Modifier.height(36.dp))
+            EmergencyNumbersButton(onOpenEmergencyNumbers)
             return@Column
         }
         HojePanel(
@@ -188,6 +197,8 @@ fun TodayScreen(
                 },
             )
         }
+        Spacer(Modifier.height(36.dp))
+        EmergencyNumbersButton(onOpenEmergencyNumbers)
     }
 
     openSlot?.let { slot ->
@@ -277,6 +288,35 @@ private fun EmptyState(
             BrandButton(stringResource(Res.string.action_add_medication), onClick = onAddMedication)
             BrandButton(stringResource(Res.string.action_add_course), onClick = onAddCourse)
         }
+    }
+}
+
+/** "Números de Emergência", at the bottom of Hoje: opens Contactos úteis do SNS. */
+@Composable
+private fun EmergencyNumbersButton(onClick: () -> Unit) {
+    val palette = TempusTheme.colors
+    val tint = palette.tints.coral
+    val shape = RoundedCornerShape(22.dp)
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .glass(shape, palette, elevation = 6.dp)
+            .clip(shape)
+            .clickable(role = Role.Button, onClick = onClick)
+            .padding(horizontal = 16.dp, vertical = 14.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Box(Modifier.size(44.dp).background(tint.soft, RoundedCornerShape(14.dp)), contentAlignment = Alignment.Center) {
+            Icon(Icons.Filled.Call, contentDescription = null, tint = tint.color, modifier = Modifier.size(22.dp))
+        }
+        Spacer(Modifier.width(14.dp))
+        Text(
+            stringResource(Res.string.emergency_button),
+            style = TempusTheme.type.rowTitle,
+            color = palette.ink,
+            modifier = Modifier.weight(1f),
+        )
+        Text("›", style = TempusTheme.type.title, color = palette.inkMute)
     }
 }
 

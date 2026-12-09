@@ -11,7 +11,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.test.junit4.v2.createComposeRule
+import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.unit.dp
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.github.takahirom.roborazzi.captureRoboImage
@@ -55,6 +57,7 @@ import org.mariacf.tempusremedium.ui.components.brandBackground
 import org.mariacf.tempusremedium.ui.pill.PillIcon
 import org.mariacf.tempusremedium.ui.screens.ArchiveScreen
 import org.mariacf.tempusremedium.ui.screens.CourseEditor
+import org.mariacf.tempusremedium.ui.screens.EmergencyNumbersScreen
 import org.mariacf.tempusremedium.ui.screens.HistoryScreen
 import org.mariacf.tempusremedium.ui.screens.MedicationEditor
 import org.mariacf.tempusremedium.ui.screens.MedicationsScreen
@@ -140,6 +143,31 @@ class ScreensScreenshotTest {
                 WidgetBanner(onOpen = {}, onClose = {})
                 WidgetGuideScreen(onClose = {}, onAdd = {})
             }
+        }
+
+    @Test
+    fun emergencyNumbers() =
+        capture("screen_emergency_numbers") {
+            EmergencyNumbersScreen(onDial = {}, onClose = {})
+        }
+
+    /**
+     * The end of the list, scrolled on a phone-sized window: in a very tall window the elevated
+     * cards far below the top cast their shadows far down, which a phone never shows.
+     */
+    @Test
+    fun emergencyNumbersEnd() =
+        capture(
+            "screen_emergency_numbers_end",
+            prepare = { composeRule.onNodeWithText("Os números podem sofrer", substring = true).performScrollTo() },
+        ) {
+            EmergencyNumbersScreen(onDial = {}, onClose = {})
+        }
+
+    @Test
+    fun emergencyNumbersDark() =
+        capture("screen_emergency_numbers_dark", dark = true) {
+            EmergencyNumbersScreen(onDial = {}, onClose = {})
         }
 
     @Test
@@ -550,6 +578,7 @@ class ScreensScreenshotTest {
         name: String,
         dark: Boolean = false,
         height: Int? = null,
+        prepare: () -> Unit = {},
         content: @Composable () -> Unit,
     ) {
         composeRule.setContent {
@@ -558,6 +587,7 @@ class ScreensScreenshotTest {
                 Box(size.brandBackground(TempusTheme.colors)) { content() }
             }
         }
+        prepare()
         composeRule.onRoot().captureRoboImage("src/test/screenshots/$name.png", screenshotOptions)
     }
 }

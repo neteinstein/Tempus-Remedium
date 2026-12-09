@@ -74,6 +74,7 @@ class MainActivity : ComponentActivity() {
                 widgets = AndroidWidgetSupport(applicationContext),
                 files = files,
                 photos = photos,
+                dial = { telUri -> openDialer(telUri) },
             )
         setContent {
             App(

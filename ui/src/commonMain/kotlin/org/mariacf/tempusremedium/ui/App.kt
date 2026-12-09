@@ -41,6 +41,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.LifecycleResumeEffect
@@ -73,6 +74,7 @@ import org.mariacf.tempusremedium.ui.resources.nav_symptoms
 import org.mariacf.tempusremedium.ui.resources.nav_today
 import org.mariacf.tempusremedium.ui.screens.ArchiveScreen
 import org.mariacf.tempusremedium.ui.screens.CourseEditor
+import org.mariacf.tempusremedium.ui.screens.EmergencyNumbersScreen
 import org.mariacf.tempusremedium.ui.screens.HistoryScreen
 import org.mariacf.tempusremedium.ui.screens.LaunchRequest
 import org.mariacf.tempusremedium.ui.screens.MedicationEditor
@@ -174,6 +176,11 @@ class PlatformUi(
     val files: FileTransfer? = null,
     /** Photos attached to symptoms; null hides the photo section of a symptom. */
     val photos: PhotoStore? = null,
+    /**
+     * Opens the phone's dialer with a `tel:` URI typed in, without calling (Números de Emergência).
+     * Null opens the URI through the platform's [androidx.compose.ui.platform.UriHandler].
+     */
+    val dial: ((telUri: String) -> Unit)? = null,
 )
 
 /** Whether [ThemeMode] resolves to dark right now. */
@@ -221,6 +228,9 @@ fun App(
     }
 
     var widgetGuide by rememberSaveable { mutableStateOf(false) }
+    // Números de Emergência, opened from the bottom of Hoje.
+    var emergencyNumbers by rememberSaveable { mutableStateOf(false) }
+    val uriHandler = LocalUriHandler.current
     // Arquivo, opened from Medicamentos; editing one of its medications returns to it.
     var showArchive by rememberSaveable { mutableStateOf(false) }
     // null = closed, NEW = adding, otherwise the id of the symptom being edited.
@@ -252,6 +262,7 @@ fun App(
         if (launchRequest != null) {
             tab = Tab.TODAY
             showArchive = false
+            emergencyNumbers = false
             editingId = null
             editingSymptomId = null
         }
@@ -270,6 +281,17 @@ fun App(
                     WidgetGuideScreen(
                         onClose = { widgetGuide = false },
                         onAdd = widgets?.takeIf { it.canPin() }?.let { support -> { support.pin() } },
+                    )
+                    return@Box
+                }
+                if (emergencyNumbers) {
+                    EmergencyNumbersScreen(
+                        onDial = { contact ->
+                            val dial = platform.dial
+                            // A device without a phone app has nothing to open the number with.
+                            if (dial != null) dial(contact.telUri) else runCatching { uriHandler.openUri(contact.telUri) }
+                        },
+                        onClose = { emergencyNumbers = false },
                     )
                     return@Box
                 }
@@ -453,6 +475,7 @@ fun App(
                                     },
                                     onUndoCourseDose = { medication, index -> viewModel.undoCourseDose(medication.id, index) },
                                     onAddCourse = { editingId = NEW_COURSE },
+                                    onOpenEmergencyNumbers = { emergencyNumbers = true },
                                     launchRequest = launchRequest,
                                     onConsumeLaunchRequest = onConsumeLaunchRequest,
                                 )

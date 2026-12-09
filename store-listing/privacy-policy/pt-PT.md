@@ -30,7 +30,8 @@ o que partilha de cada vez.
 Ficam guardados apenas no armazenamento privado da aplicação, no seu dispositivo. Outras
 aplicações não lhes acedem e a autora não tem acesso a eles. Como nenhum dado sai do dispositivo
 por ação da aplicação, a autora não trata os seus dados pessoais. Os links para mariacf.pt abrem no
-navegador do dispositivo.
+navegador do dispositivo. Em Números de Emergência, tocar num número abre a aplicação de telefone com
+ele já escrito: a chamada só é feita se a fizer, e a aplicação não pede permissão de telefone.
 
 ## Notificações e widgets
 

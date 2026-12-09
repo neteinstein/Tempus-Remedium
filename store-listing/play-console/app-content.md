@@ -104,6 +104,8 @@ parties". Why this is accurate (keep for the reviewer and for future changes):
 - Symptom photos are taken by the camera app or picked through the system photo picker and kept,
   reduced, in the app's private storage (`files/symptom-photos`). No camera or media permission
   is declared, so the "Photos" data type is neither collected nor needs a permission declaration.
+- Números de Emergência opens the phone app with `ACTION_DIAL` and the number typed in. No
+  `CALL_PHONE` or other phone permission is declared, and the app never places a call itself.
 
 If a future version adds `INTERNET` (crash reporting, sync, anything), this form and the privacy
 policy must be redone before release, and the "health info" data type will almost certainly apply.

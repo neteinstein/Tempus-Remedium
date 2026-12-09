@@ -186,6 +186,7 @@ fun main() {
             calendar = calendar,
             files = WebFileTransfer,
             photos = WebPhotoStore,
+            dial = ::openTelLink,
         )
     // A container of its own: the viewport takes over its element, and the splash must stay visible.
     persistStorage()
