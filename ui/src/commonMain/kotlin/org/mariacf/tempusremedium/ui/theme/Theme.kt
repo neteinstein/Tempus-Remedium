@@ -59,6 +59,22 @@ data class BlisterColors(
     val holeEdge: Color,
 )
 
+/** A card tint of mariacf.pt: the stripe, label and number in [color], the label on [soft]. */
+@Immutable
+data class Tint(
+    val color: Color,
+    val soft: Color,
+)
+
+/** The card tints of mariacf.pt (`.tint-teal`, `.tint-coral`, `.tint-violet`, `.tint-sun`). */
+@Immutable
+data class TintColors(
+    val teal: Tint,
+    val coral: Tint,
+    val violet: Tint,
+    val sun: Tint,
+)
+
 /**
  * The palette of the author's site, mariacf.pt ("Saúde em Família"): calm blues, frosted white
  * surfaces and soft background blobs, with a dark variant. Pill colours stay those of the
@@ -89,6 +105,8 @@ data class TempusPalette(
     val stockSoft: Color,
     val danger: Color,
     val shadow: Color,
+    /** Cards of Contactos úteis do SNS, as on mariacf.pt/sns. */
+    val tints: TintColors,
     val jar: JarColors,
     val blister: BlisterColors,
 ) {
@@ -118,6 +136,14 @@ data class TempusPalette(
                 stockSoft = Color(0xFFFBEDD0),
                 danger = Color(0xFFC2413A),
                 shadow = Color(0xFF014F8A),
+                tints =
+                    TintColors(
+                        teal = Tint(Color(0xFF1A609E), Color(0xFFDEEDFE)),
+                        coral = Tint(Color(0xFF066786), Color(0xFFD4F0FE)),
+                        violet = Tint(Color(0xFF05556F), Color(0xFFD7F0FB)),
+                        // color-mix(in srgb, --accent-2 45%, --ink)
+                        sun = Tint(Color(0xFF516D7B), Color(0xFFDCF3FC)),
+                    ),
                 jar =
                     JarColors(
                         body = Color(0x0D1A232C),
@@ -161,6 +187,13 @@ data class TempusPalette(
                 stockSoft = Color(0x24FFC861),
                 danger = Color(0xFFFF8A80),
                 shadow = Color(0xFF000000),
+                tints =
+                    TintColors(
+                        teal = Tint(Color(0xFF89C3FE), Color(0x2489C3FE)),
+                        coral = Tint(Color(0xFF7DCAEB), Color(0x247DCAEB)),
+                        violet = Tint(Color(0xFF95C6DC), Color(0x2695C6DC)),
+                        sun = Tint(Color(0xFFCDE4EF), Color(0x24A9D6E9)),
+                    ),
                 jar =
                     JarColors(
                         body = Color(0x0FFFFFFF),

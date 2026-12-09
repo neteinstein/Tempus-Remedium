@@ -39,6 +39,9 @@ SINTOMAS
 HISTÓRICO
 • A percentagem de doses tomadas nos últimos 30 dias e o resumo de cada dia.
 
+NÚMEROS DE EMERGÊNCIA
+• No fundo do ecrã Hoje, os contactos úteis do SNS: um toque abre o telefone com o número já escrito.
+
 À SUA MEDIDA
 • Horários configuráveis e aspeto automático, claro ou escuro.
 • Em português, inglês, francês, alemão e espanhol: o idioma do dispositivo ou o que escolher nas Definições.

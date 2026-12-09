@@ -53,6 +53,20 @@ external fun watchInstallable(onChange: (Boolean) -> Unit)
 )
 external fun promptInstall()
 
+/**
+ * Follows a `tel:` link, as tapping one on a page would: a phone opens its dialer with the number
+ * typed in; a computer offers whatever app handles calls. The page itself stays.
+ */
+@JsFun(
+    """(uri) => {
+        const link = document.createElement('a');
+        link.href = uri;
+        link.rel = 'noopener';
+        link.click();
+    }""",
+)
+external fun openTelLink(uri: String)
+
 /** Opened from the home screen icon rather than in a browser tab. */
 @JsFun("() => window.navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches")
 external fun isStandalone(): Boolean

@@ -29,7 +29,9 @@ what to share each time.
 
 It is stored only in the app's private storage on your device. Other apps cannot read it and the
 author has no access to it. Because the app never sends any data off the device, the author does
-not process your personal data. Links to mariacf.pt open in the device's browser.
+not process your personal data. Links to mariacf.pt open in the device's browser. In Emergency
+numbers, tapping a number opens the phone app with it typed in: the call is only made if you make it,
+and the app asks for no phone permission.
 
 ## Notifications and widgets
 

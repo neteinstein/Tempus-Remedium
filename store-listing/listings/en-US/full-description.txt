@@ -39,6 +39,9 @@ SYMPTOMS
 HISTORY
 • The share of doses taken over the last 30 days and a summary of each day.
 
+EMERGENCY NUMBERS
+• At the bottom of Today, the useful contacts of Portugal's health service (SNS): one tap opens the phone with the number typed in.
+
 MADE TO FIT
 • Configurable times and an automatic, light or dark appearance.
 • In English, Portuguese, French, German and Spanish: the device's language or the one you choose in Settings.
