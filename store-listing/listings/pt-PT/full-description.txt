@@ -1,12 +1,12 @@
-O Tempus Remedium mostra, num relance, o que há para tomar hoje e a que horas, lembra cada toma, assinala a vermelho o que ficou por tomar e avisa quando um medicamento está a acabar. Foi criado pela Dra. Maria Cortês Ferreira, médica de família.
+O Tempus Remedium é um lembrete de medicamentos e registo da medicação criado pela Dra. Maria Cortês Ferreira, médica de família. Mostra, num relance, o que há para tomar hoje e a que horas, lembra cada toma, assinala a vermelho o que ficou por tomar e avisa antes de um medicamento acabar.
 
 HOJE
 • As doses do dia em quatro horários: Manhã, Meio-dia, Noite e Deitar.
-• Cada medicamento aparece com a forma e a cor que escolheu, para o reconhecer de imediato.
+• Cada medicamento aparece com a forma e a cor que escolheu, para reconhecer cada comprimido de imediato.
 • Toque num horário para marcar cada dose como tomada ou saltada, ou use «Tomei todas». Enganou-se? Desfaça com um toque.
 • O próximo horário fica destacado; se a hora passou e ficaram doses por tomar, o horário fica a vermelho.
 
-LEMBRETES
+LEMBRETES DA MEDICAÇÃO
 • Uma notificação em cada horário com doses, com as ações «Tomei» e «Adiar 10 min», também no ecrã de bloqueio.
 • Lembretes à hora certa, mesmo com a app fechada. Se faltar uma permissão, a app mostra-o a vermelho e leva-o até ela.
 • Pode ocultar os nomes dos medicamentos no ecrã de bloqueio.
@@ -16,12 +16,12 @@ TODAS AS FORMAS, CADA UMA AO SEU RITMO
 • Todos os dias, em dias da semana à escolha (também de 2 em 2 semanas), a cada N dias, mensalmente ou em ciclos com pausa.
 • Com data de início, e sem fim, até uma data ou ao fim de N vezes.
 
-TRATAMENTOS
+ANTIBIÓTICOS E OUTROS TRATAMENTOS
 • Para antibióticos e outros medicamentos com horas certas e fim marcado: uma toma de N em N horas, em mL ou em comprimidos.
 • Termina ao fim de dias, ao fim de tomas, numa data ou quando acabar a embalagem, e cada toma tem o seu lembrete.
 • Para alguns antibióticos em xarope, a app sugere a dose, o intervalo e a duração a partir do peso da criança, com a calculadora de doses da autora. As sugestões só são guardadas se as aceitar e podem ser alteradas.
 
-REPOR EM BREVE
+REPOR EM BREVE: AVISO DE STOCK BAIXO
 • O stock desce sozinho à medida que regista as doses.
 • Veja que medicamentos estão a acabar, em frascos ou em blisters. O que acaba hoje ou amanhã pisca a vermelho.
 • Por omissão, o aviso surge quando restam 7 dias de medicação; pode escolher outro limite.
@@ -30,7 +30,7 @@ REPOR EM BREVE
 WIDGETS
 • «Hoje», «Repor em breve» e «Tratamento», no ecrã principal e, nos dispositivos que o permitem, no ecrã de bloqueio, com um guia passo a passo.
 
-SINTOMAS
+DIÁRIO DE SINTOMAS
 • Registe o que sente, como náuseas, vómitos ou tonturas, e a hora a que aconteceu, numa lista por dia.
 • Anexe uma foto, por exemplo de manchas na pele, para mostrar na consulta.
 • Apague um, vários ou todos de uma vez.
@@ -43,7 +43,7 @@ HISTÓRICO
 • Horários configuráveis e aspeto automático, claro ou escuro.
 • Em português, inglês, francês, alemão e espanhol: o idioma do dispositivo ou o que escolher nas Definições.
 
-PARTILHAR E IMPRIMIR
+PARTILHAR E IMPRIMIR A LISTA DE MEDICAMENTOS
 • Exporte todos os medicamentos, ou só os que escolher, num PDF claro e fácil de ler, com o comprimido desenhado, as horas e as doses: para imprimir, levar à consulta ou deixar a quem o ajuda.
 • Ou num ficheiro, para os passar para outro telemóvel e importá-los lá, todos ou só alguns.
 
