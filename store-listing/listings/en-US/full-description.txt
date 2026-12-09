@@ -1,12 +1,12 @@
-Tempus Remedium shows at a glance what to take today and when, reminds you of every dose, marks in red what was missed and warns you when a medication is running low. It was created by Dr Maria Cortês Ferreira, a family doctor.
+Tempus Remedium is a pill reminder and medication tracker created by Dr Maria Cortês Ferreira, a family doctor. It shows at a glance what to take today and when, reminds you of every dose, marks in red what was missed and warns you before a medication runs out.
 
 TODAY
 • The day's doses at four times: Morning, Midday, Evening and Bedtime.
-• Each medication is drawn in the form and colour you chose, so you recognise it straight away.
+• Each medication is drawn in the form and colour you chose, so you recognise each pill straight away.
 • Tap a time to mark each dose as taken or skipped, or use "Took all". Made a mistake? Undo it with one tap.
 • The next time is highlighted; once its time has passed with doses still to take, it turns red.
 
-REMINDERS
+MEDICATION REMINDERS
 • A notification at each time with doses, with "Taken" and "Snooze 10 min" actions, on the lock screen too.
 • On-time reminders, even with the app closed. If a permission is missing, the app shows it in red and takes you to it.
 • You can hide medication names on the lock screen.
@@ -16,12 +16,12 @@ EVERY FORM, EACH ON ITS OWN SCHEDULE
 • Every day, on chosen days of the week (every other week too), every N days, monthly or in cycles with breaks.
 • With a start date, and no end, until a date or after N times.
 
-COURSES
+ANTIBIOTICS AND OTHER COURSES
 • For antibiotics and other medications taken at set hours for a set time: one dose every N hours, in mL or in tablets.
 • Ends after a number of days, a number of doses, on a date or when the pack runs out, and every dose gets its reminder.
 • For some antibiotic oral suspensions, the app suggests the dose, interval and length from the child's weight, using the author's dose calculator. Suggestions are only saved if you accept them, and can be changed.
 
-REFILL SOON
+REFILL SOON: LOW-STOCK ALERTS
 • Stock goes down by itself as you log your doses.
 • See which medications are running low, as jars or blister packs. One that runs out today or tomorrow pulses red.
 • By default you are warned when 7 days of medication are left; you can choose another limit.
@@ -30,7 +30,7 @@ REFILL SOON
 WIDGETS
 • "Today", "Refill soon" and "Course", on the home screen and, on devices that support it, on the lock screen, with a step-by-step guide.
 
-SYMPTOMS
+SYMPTOM DIARY
 • Log what you feel, such as nausea, vomiting or dizziness, and the time it happened, in a list by day.
 • Attach a photo, of a skin rash for example, to show at your appointment.
 • Delete one, several or all at once.
@@ -43,8 +43,8 @@ MADE TO FIT
 • Configurable times and an automatic, light or dark appearance.
 • In English, Portuguese, French, German and Spanish: the device's language or the one you choose in Settings.
 
-SHARE AND PRINT
-• Export all your medications, or just the ones you pick, as a clear, easy-to-read PDF with each pill drawn, the times and the doses: to print, take to an appointment or leave with whoever helps you.
+SHARE AND PRINT YOUR MEDICATION LIST
+• Export all your medications, or just the ones you pick, as a clear, easy-to-read PDF with each pill drawn, the times and the doses: to print, take to an appointment or leave with whoever helps you or the person you care for.
 • Or as a file, to move them to another phone and import them there, all or just some.
 
 PRIVACY
