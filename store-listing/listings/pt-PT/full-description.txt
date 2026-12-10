@@ -4,11 +4,11 @@ HOJE
 • As doses do dia em quatro horários: Manhã, Meio-dia, Noite e Deitar.
 • Cada medicamento aparece com a forma e a cor que escolheu, para reconhecer cada comprimido de imediato.
 • Toque num horário para marcar cada dose como tomada ou saltada, ou use «Tomei todas». Enganou-se? Desfaça com um toque.
-• O próximo horário fica destacado; se a hora passou e ficaram doses por tomar, o horário fica a vermelho.
+• O próximo horário fica destacado; se passou da hora e ficaram doses por tomar, fica a vermelho.
 
 LEMBRETES DA MEDICAÇÃO
 • Uma notificação em cada horário com doses, com as ações «Tomei» e «Adiar 10 min», também no ecrã de bloqueio.
-• Lembretes à hora certa, mesmo com a app fechada. Se faltar uma permissão, a app mostra-o a vermelho e leva-o até ela.
+• Lembretes à hora certa, mesmo com a app fechada. Se faltar uma permissão, a app avisa e leva-o até ela.
 • Pode ocultar os nomes dos medicamentos no ecrã de bloqueio.
 
 TODAS AS FORMAS, CADA UMA AO SEU RITMO
@@ -25,13 +25,13 @@ REPOR EM BREVE: AVISO DE STOCK BAIXO
 • O stock desce sozinho à medida que regista as doses.
 • Veja que medicamentos estão a acabar, em frascos ou em blisters. O que acaba hoje ou amanhã pisca a vermelho.
 • Por omissão, o aviso surge quando restam 7 dias de medicação; pode escolher outro limite.
-• Notificação de stock baixo e reposição do stock quando compra uma embalagem nova.
+• Notificação de stock baixo e reposição quando compra uma embalagem nova.
 
 WIDGETS
-• «Hoje», «Repor em breve» e «Tratamento», no ecrã principal e, nos dispositivos que o permitem, no ecrã de bloqueio, com um guia passo a passo.
+• «Hoje», «Repor em breve» e «Tratamento», no ecrã principal e, onde o dispositivo o permite, no ecrã de bloqueio, com um guia passo a passo.
 
 DIÁRIO DE SINTOMAS
-• Registe o que sente, como náuseas, vómitos ou tonturas, e a hora a que aconteceu, numa lista por dia.
+• Registe o que sente, como náuseas, vómitos ou tonturas, e a que horas, numa lista por dia.
 • Anexe uma foto, por exemplo de manchas na pele, para mostrar na consulta.
 • Apague um, vários ou todos de uma vez.
 • Se quiser, o Histórico mostra os sintomas de cada dia junto às doses.
@@ -40,15 +40,15 @@ HISTÓRICO
 • A percentagem de doses tomadas nos últimos 30 dias e o resumo de cada dia.
 
 NÚMEROS DE EMERGÊNCIA
-• No fundo do ecrã Hoje, os contactos úteis do SNS: um toque abre o telefone com o número já escrito.
+• Os contactos úteis do SNS, do 112 ao SNS 24, prontos a marcar com um toque.
 
 À SUA MEDIDA
 • Horários configuráveis e aspeto automático, claro ou escuro.
-• Em português, inglês, francês, alemão e espanhol: o idioma do dispositivo ou o que escolher nas Definições.
+• Em português, inglês, francês, alemão e espanhol: o do dispositivo ou o que escolher nas Definições.
 
 PARTILHAR E IMPRIMIR A LISTA DE MEDICAMENTOS
-• Exporte todos os medicamentos, ou só os que escolher, num PDF claro e fácil de ler, com o comprimido desenhado, as horas e as doses: para imprimir, levar à consulta ou deixar a quem o ajuda.
-• Ou num ficheiro, para os passar para outro telemóvel e importá-los lá, todos ou só alguns.
+• Exporte todos os medicamentos, ou só alguns, num PDF fácil de ler, com o comprimido desenhado, as horas e as doses: para imprimir, levar à consulta ou deixar a quem o ajuda.
+• Ou num ficheiro, para os importar noutro telemóvel, todos ou só alguns.
 
 PRIVACIDADE
 • Sem conta, sem registo e sem publicidade.
