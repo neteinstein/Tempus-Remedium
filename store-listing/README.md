@@ -1,9 +1,10 @@
 # Play Store listing
 
 Everything the Play Console asks for to publish Tempus Remedium, in **pt-PT** (default language)
-and **en-US**, plus the demo video. The folder follows the layout of Gradle Play Publisher's
-`src/main/play` directory, so it can be wired into the build later (see the end of this file); for
-now it is uploaded by hand.
+and **en-US**, plus the demo video. **fr-FR**, **de-DE** and **es-ES** are text-only translations
+(title and descriptions): Play shows them with the pt-PT graphics and release notes. The folder
+follows the layout of Gradle Play Publisher's `src/main/play` directory, so it can be wired into
+the build later (see the end of this file); for now it is uploaded by hand.
 
 ```
 store-listing/
@@ -13,7 +14,7 @@ store-listing/
 │   ├── title.txt                 App name on the listing (≤ 30)
 │   ├── short-description.txt     (≤ 80)
 │   ├── full-description.txt      (≤ 4000), ends with the medical disclaimer Play requires
-│   └── graphics/
+│   └── graphics/                 pt-PT and en-US only
 │       ├── icon/1.png            512 × 512, 32-bit PNG
 │       ├── feature-graphic/1.png 1024 × 500, PNG without alpha
 │       ├── phone-screenshots/    8 × 1080 × 1920 (9:16), PNG without alpha
@@ -38,7 +39,7 @@ These need the owner and cannot be filled in from the repository:
 
 1. **The dose calculator.** Courses for some antibiotic oral suspensions get a suggested dose from
    the child's weight. That may make the app a regulated medical device, which changes the Health
-   apps declaration and the disclaimer in both descriptions. `play-console/app-content.md` →
+   apps declaration and the disclaimer in every full description. `play-console/app-content.md` →
    Health apps explains the options; decide before submitting.
 2. **Contact email.** Play requires a public contact email. Add it in Store settings (and, if the
    build is ever wired to Gradle Play Publisher, as `contact-email.txt` here).
@@ -64,6 +65,7 @@ These need the owner and cannot be filled in from the repository:
 | … → 10-inch tablet screenshots | `listings/<locale>/graphics/large-tablet-screenshots/1.png` … `5.png`, in order |
 | … → Video | YouTube URL of `docs/tempus-remedium.mp4` (pt-PT) or `video/tempus-remedium-en-US.mp4` |
 | Main store listing → Manage translations → add **English (United States) – en-US** | the `en-US` files above |
+| … → add **French (France) – fr-FR**, **German (Germany) – de-DE**, **Spanish (Spain) – es-ES** | `title.txt`, `short-description.txt` and `full-description.txt` in each of those folders; leave graphics empty to use the pt-PT ones, or upload the en-US set |
 | Release → Release notes | `release-notes/<locale>/default.txt` (between `<pt-PT>` / `<en-US>` tags) |
 | Policy → App content, Store settings | `play-console/app-content.md` |
 
@@ -147,8 +149,9 @@ shows.
 
 ## Keeping it true
 
-- If a feature, a user-visible string or a permission changes, update both full descriptions, the
-  privacy policy (all three files) and `play-console/app-content.md`.
+- If a feature, a user-visible string or a permission changes, update every full description
+  (pt-PT, en-US, fr-FR, de-DE, es-ES), the privacy policy (all three files) and
+  `play-console/app-content.md`.
 - The "no data collected" answer and the privacy policy rely on the app having no `INTERNET`
   permission. Adding one means redoing the Data safety form and the policy before that release.
 

@@ -1,0 +1,55 @@
+Tempus Remedium es un recordatorio de medicamentos y un pastillero creado por la Dra. Maria Cortês Ferreira, médica de familia. Te muestra de un vistazo qué tomar hoy y cuándo, te recuerda cada dosis, marca en rojo lo que se olvidó y te avisa antes de que se acabe un medicamento.
+
+HOY
+• Las dosis del día en cuatro horarios: Mañana, Mediodía, Noche y Dormir.
+• Cada medicamento aparece dibujado con la forma y el color que elegiste, para que reconozcas cada pastilla al instante.
+• Toca un horario para marcar cada dosis como tomada o saltada, o usa «Tomé todas». ¿Te has equivocado? Deshazlo con un toque.
+• El próximo horario aparece destacado; si pasa su hora con dosis por tomar, se pone en rojo.
+
+RECORDATORIOS DE MEDICAMENTOS
+• Una notificación en cada horario con dosis, con «Tomado» y «Posponer 10 min», también en la pantalla de bloqueo, donde puedes ocultar los nombres.
+• Recordatorios puntuales, incluso con la app cerrada. Si falta un permiso, la app lo muestra en rojo y te lleva a él.
+
+TODAS LAS FORMAS, CADA UNA CON SU PAUTA
+• Comprimidos, cápsulas, cápsulas blandas, sobres, inhaladores, parches transdérmicos, espráis nasales, gotas e inyectables, en varios colores.
+• Todos los días, los días de la semana que elijas (también en semanas alternas), cada N días, cada mes o en ciclos con descansos.
+• Desde una fecha de inicio: sin fin, hasta una fecha o tras N tomas.
+
+ANTIBIÓTICOS Y OTROS TRATAMIENTOS
+• Para antibióticos y otros medicamentos a horas fijas durante un tiempo determinado: una toma cada N horas, en mL o en comprimidos.
+• Termina tras un número de días o de tomas, en una fecha o al terminar el envase; cada toma tiene su recordatorio.
+• Para algunas suspensiones orales de antibióticos, la calculadora de dosis de la autora sugiere dosis, intervalo y duración según el peso del niño. Solo se guarda lo que aceptas, y se puede cambiar.
+
+REPONER PRONTO: AVISOS DE POCAS EXISTENCIAS
+• Las existencias bajan solas a medida que registras tus tomas.
+• Mira qué medicamentos se están acabando, en frascos o en blísteres. El que se acaba hoy o mañana parpadea en rojo.
+• Por defecto, la app te avisa cuando quedan 7 días de medicamento; puedes elegir otro límite.
+• Notificaciones de pocas existencias, y añadir existencias al comprar un envase nuevo.
+
+WIDGETS
+• «Hoy», «Reponer pronto» y «Tratamiento», en la pantalla de inicio y, en los dispositivos compatibles, en la pantalla de bloqueo, con una guía paso a paso.
+
+DIARIO DE SÍNTOMAS
+• Registra lo que sientes (náuseas, vómitos, mareos…) y a qué hora, en una lista por días.
+• Adjunta una foto, de una erupción en la piel por ejemplo, para enseñarla en la consulta.
+• Si quieres, el Historial muestra los síntomas de cada día junto a las dosis.
+
+HISTORIAL
+• El porcentaje de dosis tomadas en los últimos 30 días y un resumen de cada día.
+
+A TU MEDIDA
+• Horarios configurables y aspecto automático, claro u oscuro.
+• En español, inglés, portugués, francés y alemán: el idioma del dispositivo o el que elijas en Ajustes.
+
+COMPARTE E IMPRIME TU LISTA DE MEDICAMENTOS
+• Exporta todos tus medicamentos, o los que elijas, en un PDF claro con cada pastilla dibujada, los horarios y las dosis: para imprimir, llevar a la consulta o dejárselo a quien te ayuda o a la persona que cuidas.
+• O en un archivo, para importar todos o algunos en otro móvil.
+
+PRIVACIDAD
+• Sin cuenta, sin registro y sin anuncios.
+• La app no accede a internet: tus datos se quedan solo en tu dispositivo.
+
+AVISO IMPORTANTE
+Tempus Remedium es una herramienta para ayudarte a organizar tu medicación. No es un producto sanitario y no diagnostica, trata, cura ni previene ninguna enfermedad. Las sugerencias de la calculadora de dosis son información de apoyo y no sustituyen una receta. La app no sustituye el consejo de tu médico o farmacéutico: consulta siempre a un profesional sanitario para obtener consejo médico, diagnóstico o tratamiento.
+
+Dra. Maria Cortês Ferreira, médica de familia · mariacf.pt
