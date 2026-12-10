@@ -1,0 +1,55 @@
+Tempus Remedium est un rappel de médicaments et un pilulier créé par la Dre Maria Cortês Ferreira, médecin de famille. Il montre d’un coup d’œil quoi prendre aujourd’hui et quand, rappelle chaque dose, marque les oublis en rouge et prévient avant qu’un médicament ne s’épuise.
+
+AUJOURD’HUI
+• Les doses du jour à quatre horaires : Matin, Midi, Soir et Coucher.
+• Chaque médicament est dessiné dans la forme et la couleur choisies : vous reconnaissez chaque comprimé aussitôt.
+• Touchez un horaire pour marquer chaque dose prise ou sautée, ou « Tout pris ». Une erreur ? Annulez d’un toucher.
+• Le prochain horaire est mis en avant ; passé l’heure avec des doses à prendre, il passe au rouge.
+
+RAPPELS DE MÉDICAMENTS
+• Une notification à chaque horaire avec des doses, avec « Pris » et « Reporter de 10 min », même sur l’écran de verrouillage, où les noms peuvent être masqués.
+• Des rappels à l’heure exacte, même app fermée. S’il manque une autorisation, l’app l’indique en rouge et vous y emmène.
+
+TOUTES LES FORMES, CHACUNE À SON RYTHME
+• Comprimés, gélules, capsules molles, sachets, inhalateurs, patchs transdermiques, sprays nasaux, gouttes et injectables, en plusieurs couleurs.
+• Tous les jours, certains jours (une semaine sur deux aussi), tous les N jours, chaque mois ou en cycles avec pauses.
+• Dès une date de début : sans fin, jusqu’à une date ou après N prises.
+
+ANTIBIOTIQUES ET AUTRES TRAITEMENTS
+• Antibiotiques et autres médicaments à heures fixes sur une durée définie : une prise toutes les N heures, en mL ou en comprimés.
+• Fin après un nombre de jours ou de prises, à une date ou à la fin de la boîte ; chaque prise a son rappel.
+• Pour certaines suspensions buvables d’antibiotiques, le calculateur de doses de l’autrice propose dose, intervalle et durée selon le poids de l’enfant. Rien n’est enregistré sans votre accord, et tout reste modifiable.
+
+À RENOUVELER : ALERTES DE STOCK BAS
+• Le stock baisse tout seul quand vous notez vos prises.
+• Voyez ce qui s’épuise, en flacons ou en plaquettes ; ce qui finit aujourd’hui ou demain clignote en rouge.
+• Alerte par défaut quand il reste 7 jours de médicament, ou à la limite de votre choix.
+• Notifications de stock bas, et ajout de stock à l’achat d’une nouvelle boîte.
+
+WIDGETS
+• « Aujourd’hui », « À renouveler » et « Traitement », sur l’écran d’accueil et, si l’appareil le permet, de verrouillage, avec un guide pas à pas.
+
+JOURNAL DES SYMPTÔMES
+• Notez ce que vous ressentez (nausées, vomissements, vertiges…) et à quelle heure, dans une liste par jour.
+• Joignez une photo, d’une éruption cutanée par exemple, à montrer en consultation.
+• Au choix, l’Historique affiche les symptômes du jour à côté des doses.
+
+HISTORIQUE
+• La part des doses prises ces 30 derniers jours et un résumé de chaque jour.
+
+À VOTRE MESURE
+• Horaires configurables et apparence automatique, claire ou sombre.
+• En français, anglais, portugais, allemand et espagnol : langue de l’appareil ou au choix dans les Réglages.
+
+PARTAGER ET IMPRIMER VOTRE LISTE DE MÉDICAMENTS
+• Exportez tous vos médicaments, ou ceux de votre choix, en un PDF clair avec chaque comprimé dessiné, les horaires et les doses : à imprimer, à apporter en consultation ou à laisser à votre aidant ou à la personne que vous aidez.
+• Ou dans un fichier, pour les importer sur un autre téléphone, tous ou certains.
+
+CONFIDENTIALITÉ
+• Sans compte, sans inscription et sans publicité.
+• L’app n’accède pas à internet : vos données restent uniquement sur votre appareil.
+
+AVIS IMPORTANT
+Tempus Remedium vous aide à organiser vos médicaments. Ce n’est pas un dispositif médical : il ne diagnostique, ne traite, ne guérit ni ne prévient aucune maladie. Les suggestions du calculateur de doses sont une aide et ne remplacent pas une ordonnance. L’app ne remplace pas l’avis de votre médecin ou pharmacien : consultez toujours un professionnel de santé pour tout avis médical, diagnostic ou traitement.
+
+Dre Maria Cortês Ferreira, médecin de famille · mariacf.pt

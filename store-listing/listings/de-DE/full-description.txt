@@ -1,0 +1,55 @@
+Tempus Remedium ist eine Medikamenten-Erinnerung und ein Pillenwecker, entwickelt von der Hausärztin Dr. Maria Cortês Ferreira. Die App zeigt auf einen Blick, was Sie heute wann einnehmen, erinnert an jede Dosis, markiert Vergessenes rot und warnt, bevor ein Medikament ausgeht.
+
+HEUTE
+• Die Dosen des Tages zu vier Uhrzeiten: Morgens, Mittags, Abends und Nacht.
+• Jedes Medikament erscheint in der gewählten Form und Farbe, so erkennen Sie jede Tablette sofort.
+• Tippen Sie auf eine Uhrzeit, um jede Dosis als genommen oder ausgelassen zu markieren, oder auf „Alle genommen“. Vertippt? Ein Tippen macht es rückgängig.
+• Die nächste Uhrzeit ist hervorgehoben; ist sie vorbei und sind noch Dosen offen, wird sie rot.
+
+TABLETTEN-ERINNERUNG
+• Eine Benachrichtigung zu jeder Uhrzeit mit Dosen, mit „Genommen“ und „10 Min. später“, auch auf dem Sperrbildschirm, wo sich die Namen ausblenden lassen.
+• Pünktliche Erinnerungen, auch bei geschlossener App. Fehlt eine Berechtigung, zeigt die App das rot an und führt Sie direkt dorthin.
+
+JEDE DARREICHUNGSFORM MIT EIGENEM RHYTHMUS
+• Tabletten, Kapseln, Weichkapseln, Beutel, Inhalatoren, transdermale Pflaster, Nasensprays, Tropfen und Injektionen, in mehreren Farben.
+• Jeden Tag, an gewählten Wochentagen (auch jede zweite Woche), alle N Tage, monatlich oder in Zyklen mit Pausen.
+• Ab einem Startdatum: ohne Ende, bis zu einem Datum oder nach N Einnahmen.
+
+ANTIBIOTIKA UND ANDERE BEHANDLUNGEN
+• Antibiotika und andere Medikamente zu festen Zeiten über eine feste Dauer: eine Dosis alle N Stunden, in mL oder in Tabletten.
+• Endet nach einer Anzahl Tage oder Einnahmen, an einem Datum oder wenn die Packung leer ist; jede Einnahme bekommt ihre Erinnerung.
+• Für einige Antibiotika-Säfte schlägt der Dosisrechner der Autorin Dosis, Abstand und Dauer nach dem Gewicht des Kindes vor. Gespeichert wird nur, was Sie übernehmen, und es bleibt änderbar.
+
+BALD NACHFÜLLEN: WARNUNG BEI NIEDRIGEM BESTAND
+• Der Bestand sinkt von selbst, wenn Sie Einnahmen erfassen.
+• Sehen Sie als Gläser oder Blister, was zur Neige geht. Was heute oder morgen ausgeht, pulsiert rot.
+• Warnung standardmäßig bei Vorrat für 7 Tage oder bei einer Grenze Ihrer Wahl.
+• Benachrichtigungen bei niedrigem Bestand; neue Packungen zum Bestand hinzufügen.
+
+WIDGETS
+• „Heute“, „Bald nachfüllen“ und „Behandlung“ auf dem Startbildschirm und, wenn das Gerät es erlaubt, auf dem Sperrbildschirm, mit Schritt-für-Schritt-Anleitung.
+
+SYMPTOM-TAGEBUCH
+• Tragen Sie ein, was Sie spüren (Übelkeit, Erbrechen, Schwindel …) und wann, in einer Liste nach Tagen.
+• Hängen Sie ein Foto an, etwa von einem Hautausschlag, für den Arzttermin.
+• Auf Wunsch zeigt der Verlauf die Symptome jedes Tages neben den Dosen.
+
+VERLAUF
+• Der Anteil genommener Dosen der letzten 30 Tage und eine Übersicht pro Tag.
+
+PASST ZU IHNEN
+• Einstellbare Uhrzeiten; Darstellung automatisch, hell oder dunkel.
+• Auf Deutsch, Englisch, Portugiesisch, Französisch und Spanisch: in der Gerätesprache oder nach Wahl in den Einstellungen.
+
+MEDIKAMENTENLISTE TEILEN UND DRUCKEN
+• Exportieren Sie alle oder ausgewählte Medikamente als übersichtliches PDF mit jeder Tablette als Zeichnung, den Uhrzeiten und Dosen: zum Ausdrucken, für den Arzttermin oder für die Person, die Ihnen hilft oder die Sie betreuen.
+• Oder als Datei, um alle oder einige auf einem anderen Handy zu importieren.
+
+DATENSCHUTZ
+• Kein Konto, keine Registrierung und keine Werbung.
+• Die App geht nicht ins Internet: Ihre Daten bleiben nur auf Ihrem Gerät.
+
+WICHTIGER HINWEIS
+Tempus Remedium hilft Ihnen, Ihre Medikamente zu organisieren. Es ist kein Medizinprodukt und dient nicht der Diagnose, Behandlung, Heilung oder Vorbeugung von Krankheiten. Die Vorschläge des Dosisrechners sind nur eine Hilfe und ersetzen keine ärztliche Verordnung. Die App ersetzt nicht den Rat Ihres Arztes oder Apothekers: Fragen Sie für medizinischen Rat, Diagnose oder Behandlung immer medizinisches Fachpersonal.
+
+Dr. Maria Cortês Ferreira, Hausärztin · mariacf.pt
